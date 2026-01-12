@@ -1,1 +1,18 @@
 @import "tailwindcss";
+
+#recent::-webkit-scrollbar {
+  display: none;
+}
+
+#recent {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+#top::-webkit-scrollbar {
+  display: none;
+}
+
+#top {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
